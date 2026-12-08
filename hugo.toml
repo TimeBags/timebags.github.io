@@ -1,0 +1,38 @@
+baseURL = "https://timebags.org/"
+languageCode = "en-US"
+defaultContentLanguage = "en"
+title = "TimeBags"
+timeZone = "Europe/Rome"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "A tool to prove that a file existed before a particular time."
+  email = "admin@timebags.org"
+  github = "https://github.com/TimeBags"
+  # Leave empty to hide the link
+  twitter = "https://twitter.com/TimeBags_App"
+
+[menus]
+  [[menus.main]]
+    name = "About"
+    pageRef = "/"
+    weight = 1
+  [[menus.main]]
+    name = "News"
+    pageRef = "/news"
+    weight = 2
+
+# The old Jekyll site published its feed at /feed.xml: keep that address.
+[outputFormats.rss]
+  baseName = "feed"
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html"]
+
+[permalinks]
+  news = "/news/:year/:contentbasename/"
+
+[markup.goldmark.renderer]
+  unsafe = true

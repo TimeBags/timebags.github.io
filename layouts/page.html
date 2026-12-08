@@ -1,0 +1,8 @@
+{{ define "main" }}
+<article class="content">
+  <h1>{{ .Title }}</h1>
+  <p class="post-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></p>
+  {{ .Content }}
+</article>
+{{ with .Parent }}<p class="back"><a href="{{ .RelPermalink }}">← All news</a></p>{{ end }}
+{{ end }}

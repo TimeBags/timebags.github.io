@@ -1,0 +1,47 @@
+/* TimeBags: a minimal stylesheet with no dependencies, close to the old Jekyll "minima" look.
+   Colors are defined here. */
+:root {
+  --text: #111;
+  --muted: #6b6b6b;
+  --link: #2a7ae2;
+  --line: #e8e8e8;
+  --bg: #fdfdfd;
+  --code-bg: #eef;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 400 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  display: flex; flex-direction: column; min-height: 100vh;
+}
+main { flex: 1; padding-top: 2rem; padding-bottom: 3rem; }
+.wrapper { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--link); }
+a:visited { color: #1756a9; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3 { line-height: 1.25; font-weight: 600; }
+h1 { font-size: 2rem; margin: 0 0 1rem; }
+h2 { font-size: 1.5rem; margin: 2rem 0 .8rem; }
+code { background: var(--code-bg); padding: .1em .3em; border-radius: 3px; font-size: .9em; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.site-header { border-top: 5px solid #424242; border-bottom: 1px solid var(--line); }
+.site-header .wrapper { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1.5rem; padding-top: 1rem; padding-bottom: 1rem; }
+.site-title { font-size: 1.6rem; font-weight: 300; letter-spacing: -1px; color: #424242 !important; text-decoration: none; }
+.site-header nav { display: flex; gap: 1.2rem; }
+.site-header nav a { color: var(--text); text-decoration: none; }
+.site-header nav a:hover, .site-header nav a[aria-current] { text-decoration: underline; }
+
+.post-list { list-style: none; padding: 0; margin: 1.5rem 0 0; }
+.post-list li { margin-bottom: 1.5rem; }
+.post-list h2 { margin: .1rem 0 0; font-size: 1.4rem; }
+.post-list h2 a { text-decoration: none; }
+time, .post-meta { color: var(--muted); font-size: .9rem; }
+.post-meta { margin: -.6rem 0 1.5rem; }
+.rss, .back { margin-top: 2rem; font-size: .95rem; }
+
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+.site-footer .wrapper { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+.site-footer p { margin: 0 0 .3rem; }
+.site-footer strong { color: var(--text); }
