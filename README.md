@@ -1,7 +1,7 @@
 # timebags.org
 
 The website of [TimeBags](https://github.com/TimeBags/timebags), built with [Hugo](https://gohugo.io/)
-and published on GitHub Pages by a GitHub Actions workflow at every push on `master`.
+and published on GitHub Pages by a GitHub Actions workflow at every push on `main`.
 
 Until December 2026 the site was built with Jekyll 3.9 and the `minima` theme.
 
